@@ -1,23 +1,20 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
+import { BrowserRouter } from 'react-router-dom'
+import { Provider } from '@react-spectrum/s2'
 
-import {
-  defaultTheme,
-  Flex,
-  Provider
-} from '@adobe/react-spectrum'
+import Nav from './Nav'
+import Routes from './Routes'
 
 export default () => {
   // eslint-disable-next-line no-undef
   createRoot(document.getElementById('root')).render(
     <StrictMode>
-      <Provider
-        theme={defaultTheme}
-        UNSAFE_style={{backgroundColor: '#fff'}}
-      >
-        <Flex marginTop="size-300">
-          This paragraph is being rendered by Spectrum React component.
-        </Flex>
+      <Provider>
+        <BrowserRouter>
+          <Nav />
+          <Routes />
+        </BrowserRouter>
       </Provider>
     </StrictMode>
   )
