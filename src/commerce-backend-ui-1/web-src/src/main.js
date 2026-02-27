@@ -1,6 +1,12 @@
 import App from './components/App.jsx'
-import { register } from '@adobe/uix-guest'
+import { attach } from '@adobe/uix-guest'
 
-register({
-  id: 'my-awesome-app'
-}).then(App)
+attach({
+  id: 'my-awesome-app',
+}).then(async (guest) => {
+  App({
+    runtimeNamespace: process.env.AIO_runtime_namespace,
+    imsOrgId: guest?.sharedContext?.get('imsOrgId'),
+    imsToken: guest?.sharedContext?.get('imsToken'),
+  })
+})
