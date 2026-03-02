@@ -16,6 +16,7 @@
     "@adobe/aio-commerce-lib-api": "^0.4.1",
     "@adobe/uix-guest": "^1.1.1",
     "@react-spectrum/s2": "^1.1.0",
+    "ky": "^1.14.3",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-router-dom": "^6.30.3"

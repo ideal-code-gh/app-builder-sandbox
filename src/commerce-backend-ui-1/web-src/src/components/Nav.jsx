@@ -17,6 +17,7 @@ export default function Nav() {
 
   return (
     <div style={{
+      gap: 10,
       display: 'flex',
       justifyContent: 'right',
     }}>

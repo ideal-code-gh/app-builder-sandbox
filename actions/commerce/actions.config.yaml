@@ -1,3 +1,8 @@
+config-save:
+  function: config-save/index.js
+  runtime: nodejs:20
+  web: yes
+
 generic:
   function: generic/index.js
   runtime: nodejs:20

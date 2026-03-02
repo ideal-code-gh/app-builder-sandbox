@@ -1,7 +1,11 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom'
-import { Provider } from '@react-spectrum/s2'
+
+import {
+  Provider,
+  ToastContainer,
+} from '@react-spectrum/s2'
 
 import { AppProvider } from './Context'
 import Nav from './Nav'
@@ -14,6 +18,7 @@ export default (config) => {
       <Provider>
         <AppProvider config={config}>
           <BrowserRouter>
+            <ToastContainer placement="top" />
             <Nav />
             <Routes />
           </BrowserRouter>
